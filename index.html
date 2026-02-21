@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Love Story ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video autoplay muted loop id="bgVideo"><source src="background.mp4" type="video/mp4"></video>
+<div class="overlay"></div>
+<audio id="bgMusic" loop><source src="music.mp3" type="audio/mpeg"></audio>
+
+<div id="login" class="page active">
+<div class="title">Antara Aku dan Kamu</div>
+<p class="subtitle">Masukkan Tanggal Spesial 💌</p>
+<input type="password" id="pass">
+<button onclick="login()">Masuk</button>
+<p id="error"></p>
+</div>
+
+<div id="intro" class="page">
+<div class="title typing">Setiap detik bersamamu adalah kisah yang ingin aku simpan
+</div>
+<button onclick="showPage('slide1')">Mulai</button>
+</div>
+
+<div id="slide1" class="page">
+    <div class="title">Dari Layar, Kita Berjumpa</div>
+        <div class="story">
+            <div class="section">
+                <img src="foto1.jpg">
+                    <div class="text">
+                        <p>Semua tentang kita dimulai dari sebuah layar kecil di tanganku. Dari chat yang intens selama bertahun-tahun, dari pesan-pesan panjang yang kita kirim hampir setiap hari, dari cerita-cerita tentang hidup yang selalu kamu dengarkan dengan sabar. Kita belum pernah bertemu sama sekali, tapi aku merasa sudah mengenalmu lebih dalam daripada banyak orang yang pernah hadir di sekitarku.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="kofibrik.jpg">
+                    <div class="text">
+                        <p>Pada bulan Maret 2022, aku memberanikan diri melakukan hal yang selama ini hanya hidup di kepalaku: menemuimu untuk pertama kali. Aku mengajakmu ke sebuah tempat ngopi di Surabaya. Saat aku melihatmu secara langsung, perasaanku berubah. Kamu bukan lagi sekadar nama di layar ponsel, kamu adalah seseorang yang benar-benar nyata di depanku. Senyummu, caramu berbicara, dan caramu mendengarkan membuat hatiku mulai tumbuh pelan-pelan.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="pacet.jpg">
+                    <div class="text">
+                        <p>Sejak hari itu, aku mulai datang ke Surabaya sebulan sekali hanya untuk bertemu kamu. Hingga suatu hari, saat rindu terasa semakin berat, aku tahu kamu sedang mengikuti kegiatan kampus di Pacet. Tanpa banyak pertimbangan, aku menyusulmu. Malam itu kita makan nasi goreng sederhana di udara dingin, dan aku tinggal sehari semalam hanya untuk berada lebih dekat denganmu. Paginya, aku mengantarmu kembali ke Surabaya dengan perasaan ingin waktu berjalan lebih lambat. Dari momen itu aku semakin yakin, hingga akhirnya di akhir tahun 2022 aku memutuskan pindah kerja ke Surabaya. Keputusan itu bukan karena kota ini, tapi karena aku ingin benar-benar ada di dekatmu dan mencoba membangun sesuatu yang lebih nyata denganmu.</p>
+                    </div>
+            </div>
+        </div>
+<button onclick="showPage('slide2')">Lanjut</button>
+</div>
+<div id="slide2" class="page">
+    <div class="title">Di Balik Dinding yang Tak Terucap</div>
+        <div class="story">
+            <div class="section">
+                <img src="salah paham.jpg">
+                    <div class="text">
+                        <p>Di antara kita seolah berdiri sebuah dinding yang tak terlihat namun terasa nyata. Cara berpikir kita berjalan di arah yang berbeda, hingga percakapan pun sering tersesat dalam salah paham. Kamu mengajakku memasuki duniamu, ke mall, ke bioskop, ke tempat-tempat yang asing bagiku. Semua itu adalah hal baru yang pertama kali kulalui bersamamu. Aku belum terbiasa dengan langkahmu, belum pandai menyesuaikan diri, hingga tanpa kusadari kamu merasa aku hadir tanpa benar-benar nyaman berada di sisimu.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="tanpa genggaman.jpg">
+                    <div class="text">
+                        <p>Aku mencintaimu dengan caraku sendiri, meski caraku sering keliru. Banyak tindakanku lahir dari niat baik, namun justru menjelma menjadi luka bagimu. Aku seperti seseorang yang baru pertama kali mengenal cinta, gugup, bingung, dan tak tahu bagaimana menunjukkan rasa dengan benar. Aku ingin mendekapmu, tapi caraku justru membuat jarak. Aku ingin menjaga, namun langkahku sering salah arah.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="lonely.jpg">
+                    <div class="text">
+                        <p>Pada akhir Agustus, kamu memilih mengakhiri perjalanan ini, dan aku mengangguk dalam diam. Namun di dalam hatiku, perpisahan itu tak pernah benar-benar terjadi. Aku masih menyayangimu, masih berharap, dan masih ingin memperjuangkan kita. Bagiku, kisah ini belum selesai, ia hanya terhenti di sebuah jeda yang penuh rindu dan penyesalan.</p>
+                    </div>
+            </div>
+        </div>
+<button onclick="showPage('slide1')">Kembali</button>        
+<button onclick="showPage('slide3')">Lanjut</button>
+</div>
+<div id="slide3" class="page">
+    <div class="title">Ketika Harapan Menemukan Jalan Pulang</div>
+        <div class="story">
+            <div class="section">
+                <img src="cahaya.jpg">
+                    <div class="text">
+                        <p>Dua minggu setelah kita berpisah, karena rencana yang pernah kita simpan belum sempat terwujud, aku memberanikan diri menghubungimu kembali. Aku mengajakmu pergi tanpa tahu apakah pintu itu masih terbuka atau sudah tertutup selamanya. Namun saat kamu menjawab, “iya,” hatiku seperti menemukan kembali cahaya yang sempat padam. Di antara ragu dan takut, tumbuh sebuah harapan yang perlahan bernapas lagi.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="foto kaki.jpeg">
+                    <div class="text">
+                        <p>Pada bulan September 2023, kita melangkah bersama di Kebun Raya Purwodadi. Kita berjalan menyusuri setiap sudutnya, tertawa seperti dua orang yang sedang belajar lupa pada luka. Di hari itu, aku kembali melihat wajah bahagiamu, wajah yang pernah kurindukan dalam diam. Rasanya seperti semesta memberiku kesempatan kedua, seolah waktu mengizinkanku memperbaiki apa yang dulu sempat salah.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="gandengan.jpg">
+                    <div class="text">
+                        <P>Hari itu, kamu membuka kembali pintu hatimu untukku. Dan aku pun berjanji pada diriku sendiri untuk tidak mengulang kesalahan yang sama. Aku mulai belajar berubah lebih sabar, lebih mengerti, lebih berhati-hati dalam mencintai. Aku ingin menjadi seseorang yang tidak hanya pandai mengucap cinta, tetapi juga mampu menjagamu dengan cara yang benar.</P>
+                    </div>
+            </div>
+        </div>
+<button onclick="showPage('slide2')">Kembali</button>        
+<button onclick="showPage('slide4')">Lanjut</button>
+</div>
+<div id="slide4" class="page">
+    <div class="title">Kita yang Saling Memilih Setiap Hari</div>
+        <div class="story">
+            <div class="section">
+                <img src="karaoke.jpeg">
+                    <div class="text">
+                        <p>Awal tahun 2024, kita kembali berjalan bersama. Bukan lagi sebagai sepasang kekasih, melainkan sebagai dua orang yang saling memilih setiap hari. Aku masuk lagi ke duniamu, dan kali ini aku benar-benar menikmatinya. Aku menemanimu liburan, menonton film, bernyanyi di karaoke, dan berjalan berdua di mall tanpa rasa canggung seperti dulu. Semua terasa sederhana, namun penuh makna, karena kini aku tahu caranya hadir tanpa membuatmu merasa sendiri.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="kerjain.jpeg">
+                    <div class="text">
+                        <p>Kamu adalah mahasiswa semester akhir yang sedang berjuang dengan skripsimu. Hampir setiap hari aku menemanimu belajar di kafe. Kita sering pulang ketika malam sudah sangat larut, bahkan melewati jam tiga pagi, dan paginya aku tetap harus bekerja. Tubuhku lelah, tetapi hatiku justru penuh. Melihatmu berusaha, mendengarkan ceritamu, dan memelukmu saat air matamu jatuh membuat semua rasa capek itu terasa kecil dan tidak berarti.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="sidang.jpeg">
+                    <div class="text">
+                        <p>Saat kamu akhirnya lulus sidang di bulan Juli, kebahagiaanmu terasa seperti keberhasilanku sendiri. Namaku tertulis di skripsimu, dan di sana aku merasa menjadi bagian dari hidupmu. Aku memberimu sebuah cincin, bukan sekadar hadiah, melainkan sebuah janji: bahwa aku ingin menjagamu, berjalan bersamamu, dan suatu hari menjadikanmu sebagai seseorang yang kupanggil pasangan seumur hidup.</p>
+                    </div>
+            </div>
+        </div> 
+<button onclick="showPage('slide3')">Kembali</button>        
+<button onclick="showPage('slide5')">Lanjut</button>
+</div>
+
+<div id="slide5" class="page">
+    <div class="title">Jejak Bahagia di Antara Perjalanan</div>
+        <div class="story">
+            <div class="section">
+                <img src="wisuda.jpg">
+                    <div class="text">
+                        <p>Di hari wisudamu, aku diundang dan untuk pertama kalinya berdiri di hadapan orang tuamu. Gugup dan bahagia bercampur menjadi satu. Saat itu aku merasa semakin dekat dengan dunia yang selama ini hanya kucintai lewat dirimu. Hari itu bukan sekadar perayaan kelulusan, tetapi sebuah langkah kecil menuju hidup yang lebih nyata, dan menjadi salah satu hari paling berarti dalam perjalananku bersamamu.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="bromo.jpg">
+                    <div class="text">
+                        <p>Pada bulan Oktober, aku mengajakmu ke Gunung Bromo, sebuah mimpi yang lama kusimpan: menyambut matahari terbit bersamamu. Perjalanan itu dipenuhi tawa, dingin yang menggigit, dan rasa syukur karena kita bisa berdiri berdampingan di tempat seindah itu. Di antara kabut dan cahaya pagi, kenangan itu terasa seperti kepingan yang melengkapi cerita cinta kita di tahun tersebut.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="tahunbaru.jpg">
+                    <div class="text">
+                        <p>Kenangan dari perjalanan itu seolah belum ingin berhenti di sana. Beberapa bulan setelah kita berdiri berdampingan menyambut matahari di Bromo, kita kembali diberi waktu untuk merayakan sesuatu bersama, untuk pertama kalinya, tahun baru kita lewati berdampingan. Di antara keramaian malam dan cahaya kembang api, aku berdiri di sampingmu dengan perasaan yang berbeda dari tahun-tahun sebelumnya. Tidak ada permintaan besar, hanya doa sederhana agar langkah kita tetap searah. Saat detik-detik berganti menjadi awal tahun yang baru, aku merasa kita tidak hanya merayakan pergantian angka, tetapi juga melanjutkan cerita yang mulai kita bangun dengan lebih yakin.</p>
+                    </div>
+            </div>
+            <div class="section">
+                <img src="piknik.jpg">
+                    <div class="text">
+                        <p>Awal tahun 2025, aku kembali mengajakmu ke Kebun Raya Purwodadi untuk merayakan ulang tahunmu sekaligus mengenang hari ketika kita kembali menemukan satu sama lain. Kita menghabiskan waktu tanpa tergesa, menikmati kebersamaan dengan tenang. Dari sanalah hubungan ini terasa semakin serius. Kamu meminta sebuah tanggal untuk kita, dan kita memilih 9 Maret 2025, sebagai hari yang akan selalu kita sebut milik kita berdua.</p></div>
+            </div>
+        </div> 
+<button onclick="showPage('slide4')">Kembali</button>        
+<button onclick="showPage('slide6')">Lanjut</button>
+</div>
+
+<div id="slide6" class="page">
+    <div class="title">Jarak Bernama LDR</div>
+        <div class="story">
+            <div class="section">
+                    <div class="text">
+                        <p>Pada April 2025, aku harus pindah kerja ke Bali. Keputusan itu terasa seperti memindahkan jarak ke dalam hati kita. Setelah sekian lama berada di kota yang sama, kita kembali hanya bisa saling menatap lewat layar. Kamu menangis berhari-hari, dan aku hanya mampu menenangkanmu dengan kata-kata yang sering terasa terlalu kecil untuk menampung rindumu. Aku pergi membawa harapan, sementara kamu tinggal bersama sepi yang tak bisa kupeluk secara nyata</p>
+                        <p>Hari-harimu mulai dipenuhi rasa kesepian. Kamu merasa seperti tidak lagi memiliki seseorang yang benar-benar hadir di sampingmu. Saat kamu bercerita tentang lelah dan takutmu, jawabanku sering terdengar kosong di telingamu, seolah aku ada, tapi tidak sungguh-sungguh mendengar. Aku tidak sadar bahwa caraku mencintaimu dari kejauhan justru membuatmu merasa semakin sendiri. Niatku untuk menjaga berubah menjadi jarak yang melukai tanpa kusengaja.</p>   
+                        <p>Video call yang dulu penuh tawa perlahan berubah menjadi kebiasaan tanpa makna. Kita saling menatap dalam diam, masing-masing tenggelam dalam dunia sendiri. Tidak ada lagi cerita panjang, hanya waktu yang berjalan pelan di antara dua layar yang menyala. Jarak itu kembali membangun tembok di antara kita, lebih tinggi dari sebelumnya, lebih dingin dari yang pernah kita bayangkan, dan semakin sulit untuk ditembus dengan kata-kata.</p>
+                    </div>
+            </div>
+        </div> 
+<button onclick="showPage('slide5')">Kembali</button>        
+<button onclick="showPage('slide7')">Lanjut</button>
+</div>
+
+<div id="slide7" class="page">
+    <div class="title">Luka yang Tumbuh di Hari Bahagia</div>
+        <div class="story">
+            <div class="section">
+                    <div class="text">
+                        <p>Di hari ulang tahunku, aku menerima kenyataan yang tidak pernah ingin kudengar. Aku tahu bahwa kamu diam-diam berbicara dengan seseorang yang seharusnya tidak menjadi tempat hatimu berlabuh. Entah apa alasanmu saat itu, kata-kata dalam percakapan itu terasa seperti bukti bahwa kepercayaanku telah runtuh. Dadaku sesak, pikiranku kosong, dan dunia yang selama ini kuanggap aman mendadak terasa asing.</p>
+                        <p>Aku merasa dikhianati, meski kamu mengatakan itu bukan pengkhianatan. Rasanya seperti diselingkuhi oleh bayangan. Aku syok, hancur, dan tidak tahu harus membenci atau tetap mencintaimu. Di satu sisi aku ingin pergi, menjauh, menyelamatkan diriku dari luka yang terlalu dalam. Di sisi lain, hatiku masih menolak untuk melepaskanmu.</p>
+                        <p>Aku memilih percaya padamu, bukan karena lukaku sembuh, tapi karena cintaku belum mati. Aku menerimamu kembali bukan karena terpaksa, tetapi karena aku benar-benar mencintaimu dan ingin percaya bahwa kamu bukan orang seburuk yang ditakutkan pikiranku. Namun sejak saat itu, sesuatu di dalam diriku berubah. Trauma mulai tumbuh pelan-pelan, mengendap di setiap percakapan, di setiap jarak, di setiap rasa curiga yang tak bisa kuhentikan.</p>
+                        <p>Di waktu yang sama, pendaftaran kuliah memasuki hari-hari terakhir. Aku masih memikirkan masa depan kita, bahkan ketika hatiku sedang runtuh. Dengan semangat yang hampir habis, aku tetap mendaftar. Aku ingin tumbuh, aku ingin menjadi lebih baik, bukan hanya untuk diriku, tapi juga untuk kita. Aku melangkah dengan hati yang luka, membawa mimpi yang masih ingin kupertahankan.</p>
+                        <p>Pada bulan September, aku pulang untuk menemuimu. Aku datang dengan harapan bisa menyelesaikan semua yang tertinggal. Aku ingin memelukmu tanpa rasa takut, ingin bicara tanpa curiga. Setelah itu, aku kembali ke Bali dan memulai hidup baru sebagai mahasiswa. Aku bertemu dunia baru, orang-orang baru, dan cerita baru. Tapi luka itu ikut bersamaku. Trauma itu tidak tinggal di kota lama, ia pindah bersamaku ke hidup yang baru.</p>
+                    </div>
+            </div>
+        </div> 
+<button onclick="showPage('slide6')">Kembali</button>        
+<button onclick="showPage('slide8')">Lanjut</button>
+</div>
+
+<div id="slide8" class="page">
+    <div class="title">Saat Kita Berhenti, Aku Mulai Mengerti</div>
+        <div class="story">
+            <div class="section">
+                    <div class="text">
+                        <p>Sejak saat itu, caraku mencintaimu berubah. Aku mulai membatasi diriku sendiri. Ketika aku berkumpul dengan teman-teman baru, aku memilih diam. Aku takut kamu cemburu. Aku takut kamu merasa ditinggalkan. Aku takut kejadian itu terulang lagi. Aku mengurung diriku bukan karena tidak ingin hidup, tetapi karena terlalu takut kehilanganmu.</p>
+                        <p>Tanpa kusadari, aku menggantungkan seluruh duniaku padamu. Aku lupa bahwa aku juga harus tumbuh sebagai diriku sendiri. Hari-hari kita dipenuhi pertengkaran. Hal kecil berubah menjadi besar. Kata-kata yang seharusnya menjadi pelukan justru menjadi luka. Kita saling menyakiti dengan cara yang tidak pernah kita rencanakan.</p>
+                        <p>Kamu tidak lagi merasa memiliki pasangan, tapi merasa terpenjara oleh ketakutanku. Dan ketika kamu mengalami kecelakaan, aku tidak bisa pulang untuk berada di sisimu. Aku tidak hadir secara nyata, hanya hadir lewat kata-kata yang malah memperkeruh keadaan. Saat itu, hubungan kita benar-benar berada di titik paling rapuh.</p>
+                        <p>Ketika kamu meminta break, aku menolaknya. Aku memaksa, aku menangis, aku memohon. Aku tidak siap kehilanganmu. Aku berpikir mempertahankan berarti mencintai, padahal aku justru sedang melukai. Hari demi hari berlalu, dan aku mulai sadar: aku masih trauma, aku belum sembuh, dan aku belum dewasa dalam mencintai.</p>
+                        <p>Break itu bukan sekadar jarak. Itu adalah cermin. Aku melihat diriku yang takut, bergantung, dan belum tumbuh. Aku sadar bahwa mungkin ini terjadi karena aku terlalu berhenti berkembang. Aku berhenti menjadi diriku sendiri demi menjaga hubungan, tapi justru membuat hubungan itu semakin sesak.</p>
+                    </div>
+            </div>
+        </div> 
+<button onclick="showPage('slide7')">Kembali</button>        
+<button onclick="showPage('slide9')">Lanjut</button>
+</div>
+
+<div id="slide9" class="page">
+    <div class="title">Aku Masih Memilihmu, Dengan Cara yang Baru</div>
+        <div class="story">
+            <div class="section">
+                    <div class="text">
+                        <p>Pelan-pelan, aku mulai kembali pada diriku. Aku belajar berdiri tanpa harus selalu berpegangan. Aku mulai mencari pekerjaan, memperbaiki CV, membuka banyak peluang, dan belajar tentang dunia kerja. Aku mencoba menata masa depan yang sempat terabaikan. Aku juga mulai fokus pada kuliahku, membaca modul, belajar, dan mengenali diriku yang baru.</p>
+                        <p>Aku ingin menjadi versi diriku yang tidak lagi dikendalikan oleh rasa takut. Aku ingin tumbuh, bukan hanya demi terlihat kuat, tapi demi benar-benar sembuh. Aku belajar bahwa mencintai tidak berarti mengurung, dan menjaga tidak berarti mengikat.</p>
+                        <p>Di sisi lain, aku baru tahu bahwa kamu juga memendam banyak luka. Tekanan pekerjaan, hari-hari yang berat, cerita yang kamu simpan sendiri, dan air mata yang tidak pernah ingin kamu tunjukkan. Ketika akhirnya kamu bercerita, hatiku ikut runtuh. Kita ternyata sama-sama lelah, sama-sama terluka, hanya memilih diam dengan cara yang berbeda.</p>
+                        <p>Dan di titik ini, aku masih memilih kamu. Bukan karena aku tidak bisa pergi, tapi karena aku ingin bertahan dengan versi diriku yang lebih dewasa. Aku ingin hubungan yang tidak lagi saling menyakiti, tapi saling menguatkan. Tidak lagi saling menekan, tapi saling memahami. Tidak lagi penuh ketakutan, tapi penuh kejujuran.</p>
+                        <p>Aku tahu kamu tidak sempurna. Aku juga tidak. Tapi cintaku tidak berubah, aku ingin menikahimu. Aku sedang berusaha, pelan-pelan, menjadi seseorang yang pantas berjalan di sampingmu, bukan seseorang yang menahanmu dengan luka, tetapi seseorang yang menemanimu dengan ketenangan.</p>
+                    </div>
+            </div>
+        </div> 
+<button onclick="showPage('slide8')">Kembali</button>        
+<button onclick="showPage('slide10')">Lanjut</button>
+</div>
+
+<div class="page" id="slide10">
+  <div class="story">
+
+    <img src="foto10.jpeg" class="final-image">
+
+    <p id="finalQuote" class="final-quote">
+      “Dari layar kecil hingga dunia nyata, dari luka hingga harap,
+aku berdiri di sini dengan satu janji:
+cincin ini bukan sekadar perhiasan,
+tapi simbol tekadku untuk mencintaimu dengan setulus hati,
+menjagamu, dan suatu hari, menutup cerita ini dengan pernikahan kita.
+Aku memilihmu, hari ini, esok, dan selamanya.”
+    </p>
+
+    <button onclick="showPage('login')">Selesai</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
